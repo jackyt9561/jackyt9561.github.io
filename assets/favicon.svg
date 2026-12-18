@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Light-blue and white LEGO 2x2 brick icon">
+  <!-- Soft rounded baseplate shadow -->
+  <rect x="6" y="16" width="52" height="42" rx="10" fill="#0369A1" />
+  <!-- Main LEGO brick body -->
+  <rect x="6" y="13" width="52" height="40" rx="10" fill="#38BDF8" stroke="#0284C7" stroke-width="2" />
+  <!-- Crisp white/ice-blue top plate highlight -->
+  <rect x="9" y="15" width="46" height="28" rx="7" fill="#E0F2FE" />
+  <rect x="11" y="17" width="42" height="24" rx="5" fill="#FFFFFF" />
+  <!-- Brick front lip highlight -->
+  <path d="M12 46H52" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round" />
+
+  <!-- 2x2 LEGO Studs: Back row -->
+  <!-- Top-left stud -->
+  <ellipse cx="22" cy="24" rx="7.5" ry="5" fill="#0284C7" />
+  <ellipse cx="22" cy="21.5" rx="7.5" ry="5" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4" />
+  <ellipse cx="20.5" cy="20.2" rx="3.4" ry="1.8" fill="#E0F2FE" />
+
+  <!-- Top-right stud -->
+  <ellipse cx="42" cy="24" rx="7.5" ry="5" fill="#0284C7" />
+  <ellipse cx="42" cy="21.5" rx="7.5" ry="5" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4" />
+  <ellipse cx="40.5" cy="20.2" rx="3.4" ry="1.8" fill="#E0F2FE" />
+
+  <!-- 2x2 LEGO Studs: Front row -->
+  <!-- Bottom-left stud -->
+  <ellipse cx="22" cy="36" rx="7.5" ry="5" fill="#0284C7" />
+  <ellipse cx="22" cy="33.5" rx="7.5" ry="5" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4" />
+  <ellipse cx="20.5" cy="32.2" rx="3.4" ry="1.8" fill="#E0F2FE" />
+
+  <!-- Bottom-right stud -->
+  <ellipse cx="42" cy="36" rx="7.5" ry="5" fill="#0284C7" />
+  <ellipse cx="42" cy="33.5" rx="7.5" ry="5" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4" />
+  <ellipse cx="40.5" cy="32.2" rx="3.4" ry="1.8" fill="#E0F2FE" />
+</svg>

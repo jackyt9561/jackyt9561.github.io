@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep unreferenced local source images out of the public repo (site uses assets/images/)
+/JackyT_YT.png
+/moodi.png
+/vibe-coding-workflow.jpg
+/wisespend photo.png
+/wisespend_game.png
+/樂高風格沉穩肖像.png

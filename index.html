@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jacky Tam | HKBU BCDA · LEGO Lover · Gamer</title>
+  <meta
+    name="description"
+    content="Portfolio of Jacky Tam — HKBU Business Computing & Data Analytics student, AI & UX builder, LEGO lover, and content creator."
+  />
+  <meta name="theme-color" content="#38BDF8" />
+  <link rel="canonical" href="https://jackyt9561.github.io/" />
+
+  <!-- Open Graph (LinkedIn / Discord Embeds) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jackyt9561.github.io/" />
+  <meta property="og:title" content="Jacky Tam | HKBU BCDA · LEGO Lover · Gamer" />
+  <meta
+    property="og:description"
+    content="Portfolio of Jacky Tam — HKBU Business Computing & Data Analytics student, AI & UX builder, LEGO lover, and content creator."
+  />
+  <meta property="og:image" content="https://jackyt9561.github.io/assets/images/jacky-portrait.png" />
+  <meta property="og:image:alt" content="LEGO-style portrait of Jacky Tam" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jacky Tam | HKBU BCDA · LEGO Lover · Gamer" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Jacky Tam — HKBU Business Computing & Data Analytics student, AI & UX builder, LEGO lover, and content creator."
+  />
+  <meta name="twitter:image" content="https://jackyt9561.github.io/assets/images/jacky-portrait.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Progressive enhancement flag before stylesheets paint -->
+  <script>document.documentElement.classList.add('js-ready');</script>
+
+  <!-- Stylesheets in strict load order -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/lego-components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="#about" aria-label="Jacky Tam home">
+        <img
+          class="site-brand__icon"
+          src="assets/favicon.svg"
+          alt=""
+          width="28"
+          height="28"
+          aria-hidden="true"
+        />
+        <span class="site-brand__text">
+          <span class="site-brand__name">Jacky Tam</span>
+          <span class="site-brand__code">HKBU · BCDA</span>
+        </span>
+      </a>
+
+      <div class="site-header__actions">
+        <div id="header-status" class="header-status" aria-live="polite"></div>
+
+        <button
+          id="header-discord-btn"
+          type="button"
+          class="lego-btn lego-btn--discord"
+          data-copy="jackytam538"
+          aria-label="Copy Discord username jackytam538"
+        >
+          Discord: jackytam538
+        </button>
+
+        <button
+          id="mobile-nav-toggle"
+          type="button"
+          class="mobile-nav-toggle lego-btn lego-btn--ghost"
+          aria-expanded="false"
+          aria-controls="mobile-brick-nav"
+          aria-label="Toggle section navigation"
+        >
+          <span class="mobile-nav-toggle__studs" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span class="mobile-nav-toggle__label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Brick Navigation Drawer (< 1024px) -->
+  <nav
+    id="mobile-brick-nav"
+    class="mobile-brick-nav"
+    hidden
+    aria-label="Mobile section navigation"
+  ></nav>
+
+  <!-- Right-Hand Vertical LEGO Brick Sidebar (>= 1024px) -->
+  <aside id="brick-sidebar" class="brick-sidebar-wrap" aria-label="Section navigation">
+    <nav class="brick-sidebar" aria-label="Section quick jump">
+      <div class="brick-sidebar__track" aria-hidden="true">
+        <div id="sidebar-progress" class="brick-sidebar__progress"></div>
+      </div>
+      <ul id="brick-sidebar-list" class="brick-sidebar__list"></ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <noscript>
+      <div class="container">
+        <p class="lego-brick">
+          JavaScript is disabled in your browser. Enable JavaScript to view Jacky Tam's interactive LEGO portfolio.
+        </p>
+      </div>
+    </noscript>
+
+    <section id="about" class="portfolio-section" data-section="about" aria-label="About Jacky Tam"></section>
+    <section id="projects" class="portfolio-section" data-section="projects" aria-label="Projects"></section>
+    <section id="skills" class="portfolio-section" data-section="skills" aria-label="Skills"></section>
+    <section id="journey" class="portfolio-section" data-section="journey" aria-label="Experience and Education"></section>
+    <section id="connect" class="portfolio-section" data-section="connect" aria-label="Connect"></section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Project Screenshot Lightbox -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    hidden
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__panel" role="document">
+      <button
+        type="button"
+        class="lightbox__close lego-btn lego-btn--ghost"
+        aria-label="Close image preview"
+      >
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <div class="lightbox__media-wrap">
+        <img id="lightbox-img" class="lightbox__img" src="" alt="" />
+      </div>
+      <div class="lightbox__footer">
+        <p id="lightbox-caption" class="lightbox__caption"></p>
+        <div id="lightbox-nav" class="lightbox__nav" hidden>
+          <button
+            id="lightbox-prev"
+            type="button"
+            class="lego-btn lego-btn--secondary"
+            aria-label="Previous screenshot"
+          >
+            &larr; Prev
+          </button>
+          <span id="lightbox-counter" class="lightbox__counter">1 / 1</span>
+          <button
+            id="lightbox-next"
+            type="button"
+            class="lego-btn lego-btn--secondary"
+            aria-label="Next screenshot"
+          >
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy / Action Toast -->
+  <div id="brick-toast" class="brick-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts in strict classic defer order -->
+  <script defer src="data/portfolio.js"></script>
+  <script defer src="js/render.js"></script>
+  <script defer src="js/sidebar.js"></script>
+  <script defer src="js/interactions.js"></script>
+</body>
+</html>
